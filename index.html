@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shewriar Nafij Simanto - Portfolio</title>
+    <!-- Google Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* ================= CSS (Design) ================= */
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+            font-family: 'Poppins', sans-serif; 
+            scroll-behavior: smooth; 
+        }
+        body { 
+            background: #0f172a; 
+            color: #f8fafc; 
+        }
+        /* Navbar */
+        header { 
+            display: flex; justify-content: space-between; align-items: center; 
+            padding: 20px 8%; background: rgba(15, 23, 42, 0.9); 
+            position: fixed; width: 100%; top: 0; z-index: 1000; 
+            backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,0.1); 
+        }
+        .logo { font-size: 24px; font-weight: 700; color: #38bdf8; text-decoration: none; }
+        .nav-links { display: flex; gap: 25px; list-style: none; }
+        .nav-links a { color: #cbd5e1; text-decoration: none; font-weight: 500; transition: 0.3s; }
+        .nav-links a:hover { color: #38bdf8; }
+        
+        /* Hero Section */
+        section { padding: 120px 8% 80px; min-height: 100vh; display: flex; flex-direction: column; justify-content: center; }
+        .hero { text-align: center; }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 10px; }
+        .hero h1 span { color: #38bdf8; }
+        .hero h2 { font-size: 1.5rem; color: #94a3b8; font-weight: 400; margin-bottom: 25px; min-height: 35px; }
+        .hero p { max-width: 650px; margin: 0 auto 35px auto; color: #cbd5e1; line-height: 1.8; font-size: 1.1rem; }
+        
+        /* Button */
+        .btn { 
+            padding: 12px 30px; background: #38bdf8; color: #0f172a; 
+            text-decoration: none; font-weight: 600; border-radius: 8px; 
+            transition: 0.3s; border: 2px solid #38bdf8; 
+        }
+        .btn:hover { background: transparent; color: #38bdf8; box-shadow: 0 0 15px rgba(56, 189, 248, 0.4); }
+        
+        /* Skills Section */
+        .skills-grid { 
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); 
+            gap: 20px; margin-top: 50px; 
+        }
+        .skill-card { 
+            background: #1e293b; padding: 35px 20px; text-align: center; 
+            border-radius: 12px; transition: 0.3s; border: 1px solid rgba(255,255,255,0.05); 
+        }
+        .skill-card:hover { transform: translateY(-8px); border-color: #38bdf8; }
+        .skill-card i { font-size: 45px; color: #38bdf8; margin-bottom: 15px; }
+        
+        /* Footer */
+        .footer { text-align: center; padding: 25px; background: #0b1120; color: #64748b; font-size: 14px; }
+        
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            header { padding: 15px 5%; flex-direction: column; gap: 15px; }
+            .hero h1 { font-size: 2.5rem; }
+            section { padding: 120px 5% 60px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">Shewriar.</a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Hi, I'm <span>Shewriar Nafij Simanto</span></h1>
+        <h2 id="typing-text"></h2>
+        <p>I am a passionate technology enthusiast from Bangladesh. Currently studying Diploma in Computer Science & Technology (CST), I love exploring web development, AI, and building innovative digital solutions.</p>
+        <div>
+            <a href="https://github.com/shewriar007" target="_blank" class="btn"><i class="fab fa-github"></i> My GitHub</a>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 10px;">My <span style="color: #38bdf8;">Skills</span></h2>
+        <p style="text-align: center; color: #94a3b8;">Technologies I work with</p>
+        
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i class="fab fa-html5"></i>
+                <h3>HTML5</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-css3-alt"></i>
+                <h3>CSS3</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-js"></i>
+                <h3>JavaScript</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-python"></i>
+                <h3>Python</h3>
+            </div>
+        </div>
+    </section>
+    
+    <footer class="footer">
+        <p>© 2026 Shewriar Nafij Simanto. Built with HTML, CSS & JS.</p>
+    </footer>
+
+    <script>
+        /* ================= JavaScript ================= */
+        // Auto Typing Effect for subtitle
+        const textElement = document.getElementById('typing-text');
+        const textToType = "CST Student & Web Developer";
+        let index = 0;
+
+        function typeWriter() {
+            if (index < textToType.length) {
+                textElement.innerHTML += textToType.charAt(index);
+                index++;
+                setTimeout(typeWriter, 100); // Typing speed
+            }
+        }
+        
+        // Start typing when page loads
+        window.onload = () => {
+            setTimeout(typeWriter, 500);
+        };
+    </script>
+</body>
+</html>
