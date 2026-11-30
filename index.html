@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <meta name="description" content="Personal Portfolio Website">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">PORT<span>FOLIO.</span></a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <button id="themeToggle" aria-label="Toggle theme">
+                <i class="fas fa-moon"></i>
+            </button>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+</header>
+
+
+<!-- HOME -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <p class="intro">HELLO, I'M</p>
+
+        <h1>Your <span>Name</span></h1>
+
+        <h2>I'm a <span class="typing-text">Web Developer</span></h2>
+
+        <p class="hero-description">
+            I am a passionate technology enthusiast interested in
+            programming, web development, artificial intelligence
+            and building innovative digital solutions.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="btn primary-btn">View My Work</a>
+            <a href="#contact" class="btn secondary-btn">Contact Me</a>
+        </div>
+
+        <div class="social-links">
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-github"></i>
+            </a>
+
+            <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-linkedin"></i>
+            </a>
+
+            <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-facebook"></i>
+            </a>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <div class="image-circle">
+            <i class="fas fa-user-astronaut"></i>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section class="section" id="about">
+
+    <div class="section-heading">
+        <p>GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+    </div>
+
+    <div class="about-content">
+
+        <div class="about-image">
+            <i class="fas fa-code"></i>
+        </div>
+
+        <div class="about-text">
+            <h3>Technology Enthusiast & Developer</h3>
+
+            <p>
+                Hello! I am a technology enthusiast who loves exploring
+                computers, programming and modern technologies.
+                I enjoy learning new skills and developing creative
+                solutions using technology.
+            </p>
+
+            <div class="about-details">
+                <p><strong>Name:</strong> Your Name</p>
+                <p><strong>Education:</strong> Your Education</p>
+                <p><strong>Location:</strong> Bangladesh</p>
+                <p><strong>Email:</strong> your@email.com</p>
+            </div>
+
+            <a href="#contact" class="btn primary-btn">Let's Talk</a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- SKILLS -->
+<section class="section skills-section" id="skills">
+
+    <div class="section-heading">
+        <p>MY EXPERTISE</p>
+        <h2>My <span>Skills</span></h2>
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <i class="fab fa-html5"></i>
+            <h3>HTML5</h3>
+            <p>Web Structure</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fab fa-css3-alt"></i>
+            <h3>CSS3</h3>
+            <p>Web Design</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fab fa-js"></i>
+            <h3>JavaScript</h3>
+            <p>Web Interactivity</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fab fa-python"></i>
+            <h3>Python</h3>
+            <p>Programming</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fab fa-github"></i>
+            <h3>GitHub</h3>
+            <p>Version Control</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fas fa-brain"></i>
+            <h3>Artificial Intelligence</h3>
+            <p>AI & Machine Learning</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+
+    <div class="section-heading">
+        <p>MY RECENT WORK</p>
+        <h2>My <span>Projects</span></h2>
+    </div>
+
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <div class="project-icon">
+                <i class="fas fa-calculator"></i>
+            </div>
+
+            <div class="project-info">
+                <h3>Python Calculator</h3>
+                <p>A simple calculator application built using Python.</p>
+                <span>Python</span>
+                <a href="#" target="_blank">View Project →</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-icon">
+                <i class="fas fa-globe"></i>
+            </div>
+
+            <div class="project-info">
+                <h3>Portfolio Website</h3>
+                <p>A responsive portfolio website using HTML, CSS and JS.</p>
+                <span>HTML | CSS | JS</span>
+                <a href="#" target="_blank">View Project →</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-icon">
+                <i class="fas fa-robot"></i>
+            </div>
+
+            <div class="project-info">
+                <h3>AI Assistant</h3>
+                <p>An experimental project exploring artificial intelligence.</p>
+                <span>Python | AI</span>
+                <a href="#" target="_blank">View Project →</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- EDUCATION -->
+<section class="section education-section">
+
+    <div class="section-heading">
+        <p>MY LEARNING JOURNEY</p>
+        <h2>My <span>Education</span></h2>
+    </div>
+
+    <div class="education-card">
+        <i class="fas fa-graduation-cap"></i>
+
+        <div>
+            <h3>Diploma in Computer Science & Technology</h3>
+            <p>Your Polytechnic Institute</p>
+            <span>Currently Studying</span>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+
+    <div class="section-heading">
+        <p>GET IN TOUCH</p>
+        <h2>Contact <span>Me</span></h2>
+    </div>
+
+    <div class="contact-content">
+
+        <div class="contact-info">
+            <h3>Let's Connect!</h3>
+
+            <p>
+                Have a project idea or want to connect?
+                Feel free to contact me.
+            </p>
+
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>your@email.com</span>
+            </div>
+
+            <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Bangladesh</span>
+            </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+
+            <input type="text" id="name" placeholder="Your Name" required>
+
+            <input type="email" id="email" placeholder="Your Email" required>
+
+            <textarea id="message" placeholder="Your Message" rows="6" required></textarea>
+
+            <button type="submit" class="btn primary-btn">
+                Send Message <i class="fas fa-paper-plane"></i>
+            </button>
+
+        </form>
+
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <h3>PORT<span>FOLIO.</span></h3>
+
+    <p>Designed & Developed with Passion.</p>
+
+    <p class="copyright">
+        © <span id="year"></span> Your Name. All Rights Reserved.
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
