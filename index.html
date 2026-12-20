@@ -1,0 +1,358 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Information Form</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+    font-family: 'Inter', sans-serif;
+    background:
+        radial-gradient(circle at top left, #263b70, transparent 40%),
+        radial-gradient(circle at bottom right, #542d75, transparent 40%),
+        #080d1c;
+    color: white;
+}
+
+.form-container {
+    width: 100%;
+    max-width: 500px;
+    padding: 35px;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 25px;
+    background: rgba(255,255,255,0.07);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+}
+
+h1 {
+    text-align: center;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #aebbd4;
+    font-size: 13px;
+    margin-bottom: 28px;
+}
+
+/* Picture Upload */
+
+.upload-box {
+    border: 2px dashed rgba(255,255,255,0.25);
+    border-radius: 16px;
+    padding: 25px 15px;
+    text-align: center;
+    cursor: pointer;
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+.upload-box:hover {
+    border-color: #60a5fa;
+    background: rgba(96,165,250,0.08);
+}
+
+.upload-icon {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.upload-box p {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.upload-box small {
+    display: block;
+    margin-top: 7px;
+    color: #aebbd4;
+}
+
+#preview {
+    display: none;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 0 auto 12px;
+    border: 3px solid #60a5fa;
+}
+
+input[type="file"] {
+    display: none;
+}
+
+/* Input Fields */
+
+.form-group {
+    margin-bottom: 19px;
+}
+
+label {
+    display: block;
+    margin-bottom: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #dce7ff;
+}
+
+input {
+    width: 100%;
+    padding: 14px 15px;
+    border-radius: 11px;
+    border: 1px solid rgba(255,255,255,0.15);
+    background: rgba(255,255,255,0.07);
+    color: white;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 3px rgba(96,165,250,0.12);
+}
+
+input::placeholder {
+    color: #8492ad;
+}
+
+/* Submit Button */
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #2563eb, #6366f1);
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 8px;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(37,99,235,0.3);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 11px;
+    color: #9aa9c4;
+}
+
+@media(max-width: 480px) {
+    .form-container {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="form-container">
+
+    <h1>Student Information</h1>
+    <p class="subtitle">
+        Please fill in your information correctly.
+    </p>
+
+    <form id="studentForm">
+
+        <!-- Picture Upload -->
+
+        <label for="picture" class="upload-box">
+
+            <img id="preview" alt="Picture Preview">
+
+            <div class="upload-icon">📷</div>
+
+            <p id="uploadText">Upload Your Picture</p>
+
+            <small>JPG, PNG or WEBP</small>
+
+        </label>
+
+        <input
+            type="file"
+            id="picture"
+            accept="image/jpeg,image/png,image/webp"
+            required
+        >
+
+        <!-- Name -->
+
+        <div class="form-group">
+            <label for="name">Name</label>
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your full name"
+                required
+            >
+        </div>
+
+        <!-- Roll -->
+
+        <div class="form-group">
+            <label for="roll">Roll</label>
+            <input
+                type="text"
+                id="roll"
+                placeholder="Enter your roll number"
+                required
+            >
+        </div>
+
+        <!-- Registration -->
+
+        <div class="form-group">
+            <label for="registration">Registration Number</label>
+            <input
+                type="text"
+                id="registration"
+                placeholder="Enter registration number"
+                required
+            >
+        </div>
+
+        <!-- Department -->
+
+        <div class="form-group">
+            <label for="department">Department</label>
+            <input
+                type="text"
+                id="department"
+                placeholder="Enter your department"
+                required
+            >
+        </div>
+
+        <!-- Institute -->
+
+        <div class="form-group">
+            <label for="institute">Institute</label>
+            <input
+                type="text"
+                id="institute"
+                placeholder="Enter institute name"
+                required
+            >
+        </div>
+
+        <!-- Phone Number -->
+
+        <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Enter phone number"
+                pattern="[0-9+ -]{10,16}"
+                required
+            >
+        </div>
+
+        <button type="submit" id="submitBtn">
+            Submit Information →
+        </button>
+
+    </form>
+
+    <p class="footer">
+        Student Information Submission Portal
+    </p>
+
+</div>
+
+<script>
+
+// Picture Preview
+
+const picture = document.getElementById("picture");
+const preview = document.getElementById("preview");
+const uploadText = document.getElementById("uploadText");
+
+picture.addEventListener("change", function() {
+
+    const file = this.files[0];
+
+    if (!file) return;
+
+    if (file.size > 5 * 1024 * 1024) {
+        alert("Picture must be smaller than 5MB.");
+        this.value = "";
+        return;
+    }
+
+    const imageURL = URL.createObjectURL(file);
+
+    preview.src = imageURL;
+    preview.style.display = "block";
+
+    uploadText.textContent = file.name;
+
+    document.querySelector(".upload-icon").style.display = "none";
+
+});
+
+// Form Submit
+
+document.getElementById("studentForm")
+.addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    const studentData = {
+        name: document.getElementById("name").value,
+        roll: document.getElementById("roll").value,
+        registration: document.getElementById("registration").value,
+        department: document.getElementById("department").value,
+        institute: document.getElementById("institute").value,
+        phone: document.getElementById("phone").value,
+        picture: picture.files[0]
+    };
+
+    console.log("Student Information:", studentData);
+
+    alert("Form validated successfully! Backend connection is required to save your information.");
+
+});
+
+</script>
+
+</body>
+</html>
