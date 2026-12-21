@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box;text-decoration:none;border:none;outline:none;font-family:'Poppins',sans-serif}
+html{font-size:62.5%;scroll-behavior:smooth}
+body{width:100%;min-height:100vh;overflow-x:hidden;background:#080808;color:#fff}
+header{position:fixed;top:0;left:0;width:100%;padding:2rem 9%;background:rgba(0,0,0,.86);backdrop-filter:blur(12px);display:flex;justify-content:space-between;align-items:center;z-index:100}
+.logo{font-size:3rem;color:#b74b4b;font-weight:800;cursor:pointer}
+nav a{font-size:1.7rem;color:#fff;margin-left:3.5rem;font-weight:500;transition:.25s}
+nav a:hover,nav a.active{color:#b74b4b}
+section{min-height:100vh;padding:12rem 9% 5rem}
+.home{display:flex;justify-content:center;align-items:center;gap:8rem;background:#080808}
+.home-img{flex:1;display:flex;justify-content:center}
+.home-img img{width:min(34vw,390px);aspect-ratio:1;object-fit:cover;border-radius:50%;border:4px solid #b74b4b;box-shadow:0 0 25px #b74b4b;display:block}
+.home-content{flex:1}
+.home-content h1{font-size:clamp(3.5rem,5vw,6rem);font-weight:700;line-height:1.25}
+.home-content h1 span,.typing-text span{color:#b74b4b}
+.typing-text{font-size:3.2rem;font-weight:600;margin:1.5rem 0}
+.home-content p{font-size:1.6rem;line-height:1.9;color:#ddd}
+.social-icons{display:flex;flex-wrap:wrap;align-items:center;gap:1.5rem;margin:2.5rem 0}
+.social-icons a{display:inline-flex;justify-content:center;align-items:center;width:5.2rem;height:5.2rem;flex:0 0 5.2rem;border:2px solid #b74b4b;border-radius:50%;font-size:2.2rem;color:#b74b4b;transition:.25s}
+.social-icons a:hover{background:#b74b4b;color:#080808;box-shadow:0 0 18px #b74b4b}
+.btn{display:inline-block;padding:1rem 2.8rem;border:2px solid #b74b4b;border-radius:4rem;font-size:1.6rem;color:#b74b4b;font-weight:600;letter-spacing:.1rem;transition:.25s}
+.btn:hover{background:#b74b4b;color:#080808;box-shadow:0 0 20px #b74b4b}
+@media(max-width:995px){header{padding:2rem 5%}nav a{margin-left:1.5rem;font-size:1.4rem}.home{gap:4rem;padding-left:6%;padding-right:6%}}
+@media(max-width:750px){header{position:absolute;flex-direction:column;gap:1.2rem}nav{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem}nav a{margin:0;font-size:1.3rem}.home{flex-direction:column;gap:3.5rem;text-align:center;padding-top:15rem}.home-img img{width:min(68vw,300px)}.social-icons{justify-content:center;max-width:100%;gap:1.2rem}.home-content p{font-size:1.5rem}.typing-text{font-size:2.2rem;line-height:1.5}.typing-text span{display:inline}}
