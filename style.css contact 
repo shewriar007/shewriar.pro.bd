@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: #080808;
+  color: #fff;
+}
+
+.contact-section {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 32px 18px;
+  background: radial-gradient(ellipse at top, rgba(183, 75, 75, .16), transparent 55%), #080808;
+}
+
+.contact-card {
+  width: min(100%, 560px);
+  padding: clamp(28px, 6vw, 52px);
+  border: 1px solid rgba(183, 75, 75, .55);
+  border-radius: 24px;
+  background: #101010;
+  box-shadow: 0 0 35px rgba(183, 75, 75, .13);
+}
+
+.eyebrow {
+  color: #b74b4b;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 8vw, 4.2rem);
+  line-height: 1.15;
+  margin-bottom: 14px;
+}
+
+h1 span {
+  color: #b74b4b;
+}
+
+.intro {
+  color: #c9c9c9;
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.contact-link {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 17px;
+  margin-top: 15px;
+  color: #fff;
+  text-decoration: none;
+  border: 1.5px solid #71363b;
+  border-radius: 16px;
+  background: #151515;
+  transition: .25s ease;
+}
+
+.contact-link:hover {
+  border-color: #b74b4b;
+  background: #1d1213;
+  transform: translateY(-3px);
+  box-shadow: 0 0 20px rgba(183, 75, 75, .2);
+}
+
+.icon {
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid #b74b4b;
+  border-radius: 50%;
+  color: #b74b4b;
+  font-size: 1.2rem;
+}
+
+.details {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.details strong {
+  font-size: 1rem;
+}
+
+.details small {
+  color: #bdbdbd;
+  font-size: .88rem;
+  overflow-wrap: anywhere;
+}
+
+.arrow {
+  color: #b74b4b;
+  font-size: .95rem;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 28px;
+  color: #b74b4b;
+  text-decoration: none;
+  font-size: .95rem;
+  font-weight: 600;
+  transition: .2s;
+}
+
+.back-link:hover {
+  color: #fff;
+}
+
+@media (max-width: 420px) {
+  .contact-link {
+    gap: 12px;
+    padding: 14px;
+  }
+
+  .icon {
+    width: 43px;
+    height: 43px;
+    flex-basis: 43px;
+  }
+}
